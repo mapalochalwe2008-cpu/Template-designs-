@@ -1,0 +1,6 @@
+{
+  "name": "NovaTemplates",
+  "description": "Professionally designed, editable digital business templates for modern founders worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
